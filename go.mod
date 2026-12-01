@@ -1,4 +1,4 @@
-module github.com/jovelg/wallet-sniff
+module github.com/jovelg/walletwatch
 
 go 1.25.6
 

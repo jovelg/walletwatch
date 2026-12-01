@@ -12,7 +12,7 @@ import (
 	"time"
 
 	tea "github.com/charmbracelet/bubbletea"
-	"github.com/jovelg/wallet-sniff/internal/walletwatch"
+	"github.com/jovelg/walletwatch/internal/walletwatch"
 )
 
 type walletFlags []string
