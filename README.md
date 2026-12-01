@@ -2,9 +2,9 @@
 
 `walletwatch` is a read-only terminal app for following trades by public Polymarket wallets. It polls Polymarket’s public APIs for maker and taker fills. No account, API key, or wallet connection is required. It never places orders or writes a trade log.
 
-## Setup
+## setup
 
-Install [Go 1.25.6 or newer](https://go.dev/dl/) and Git, then build the CLI:
+install [Go 1.25.6 or newer](https://go.dev/dl/) and Git, then build the CLI:
 
 ```sh
 git clone https://github.com/jovelg/walletwatch.git
@@ -13,9 +13,9 @@ go build -o walletwatch ./cmd/walletwatch
 ./walletwatch -h
 ```
 
-## Watch a wallet
+## tracking
 
-Replace `@example` with the exact public handle you want to follow:
+replace `@example` with the exact public handle you want to follow:
 
 ```sh
 ./walletwatch -wallet '@example'
@@ -31,7 +31,7 @@ Repeat `-wallet` to follow multiple wallets. In this example, `first` and `secon
 
 By default, the app looks back 15 minutes at startup and waits 2 seconds per wallet after each completed poll. It rechecks the previous 5 minutes for late-indexed trades. This is an indexed trade feed, not a live blockchain stream: fills can appear late or be missed.
 
-## Read the feed
+## usage
 
 | Key | Action |
 | --- | --- |
